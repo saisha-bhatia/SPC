@@ -2,6 +2,7 @@
 int main()
 {
     char c;
+    int a;
     scanf("%c", &c);
     if(c >= 'A' && c <= 'Z')
     {
